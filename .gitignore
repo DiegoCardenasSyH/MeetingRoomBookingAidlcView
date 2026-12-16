@@ -1,0 +1,20 @@
+# Dependencias
+node_modules/
+
+# Build
+dist/
+
+# Cobertura
+coverage/
+
+# Entorno local
+*.local
+.env
+.env.*
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Capturas locales de validación visual (evidencia temporal)
+docs/visual-validation/*.png

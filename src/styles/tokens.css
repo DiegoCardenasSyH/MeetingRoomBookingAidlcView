@@ -1,0 +1,70 @@
+/*
+ * Design tokens centralizados — extraídos del tema de ./uiux/ (code.html).
+ * Paleta, radios, espaciados, sombras y transiciones idénticos a los diseños.
+ * Los tamaños tipográficos se centralizan como clases .t-* en base.css.
+ */
+:root {
+  /* Colores */
+  --c-primary: #a03b00;
+  --c-on-primary: #ffffff;
+  --c-primary-hover: #7d2d00;
+  --c-on-primary-hover: #ffffff;
+  --c-primary-container: #ffede7;
+  --c-on-primary-container: #591d00;
+  --c-primary-container-40: rgba(255, 237, 231, 0.4);
+  --c-surface: #ffffff;
+  --c-on-surface: #1e293b;
+  --c-surface-secondary: #f6f7f9;
+  --c-on-surface-secondary: #1e293b;
+  --c-surface-container: #eff1f5;
+  --c-on-surface-container: #334155;
+  --c-on-surface-muted: #475569;
+  --c-outline: #cbd5e1;
+  --c-outline-variant: #e2e8f0;
+  --c-success: #006d30;
+  --c-on-success: #ffffff;
+  --c-success-container: #e8f7ed;
+  --c-on-success-container: #003916;
+  --c-warning: #9b4500;
+  --c-on-warning: #ffffff;
+  --c-warning-container: #ffede5;
+  --c-on-warning-container: #532200;
+  --c-error: #b91c1c;
+  --c-on-error: #ffffff;
+  --c-error-container: #ffedea;
+  --c-on-error-container: #690005;
+
+  /* Bordes de alerta (color/20 de Tailwind) */
+  --c-border-error-20: rgba(185, 28, 28, 0.2);
+  --c-border-warning-20: rgba(155, 69, 0, 0.2);
+  --c-border-success-20: rgba(0, 109, 48, 0.2);
+  --c-ring-primary-20: rgba(160, 59, 0, 0.2);
+  --c-backdrop: rgba(30, 41, 59, 0.4);
+
+  /* Radios */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-full: 9999px;
+
+  /* Espaciados */
+  --sp-gutter-xs: 4px;
+  --sp-gutter-sm: 8px;
+  --sp-gutter-md: 16px;
+  --sp-gutter-lg: 24px;
+  --sp-gutter-xl: 32px;
+  --sp-section: 40px;
+  --sp-page-margin: 24px;
+
+  /* Tipografía */
+  --font-sans: 'Inter', sans-serif;
+
+  /* Sombras (shadow-sm / shadow-lg de Tailwind) */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+
+  /* Transiciones */
+  --t-state-change: 120ms ease-out;
+  --t-surface-enter: 200ms cubic-bezier(0.2, 0, 0, 1);
+}
